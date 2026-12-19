@@ -135,7 +135,7 @@ PipeMind/
 Clone the repository and move into its directory:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/habiba239/PipeMind.git
 cd PipeMind
 ```
 
