@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+monitoring/.env
+
+# Runtime outputs
+outputs/
+tracking/*.jsonl
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+
+# Generated reports and artifacts
+*.pkl
+*.joblib
+*.pdf
+
+# IDE
+.vscode/
+.idea/
